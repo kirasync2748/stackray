@@ -1,0 +1,21 @@
+{
+  "name": "stackray",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Cross-device Manifest V3 website technology, security header, performance, and design inspector.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kirasync2748/stackray.git"
+  },
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "jszip": "^3.10.2"
+  }
+}

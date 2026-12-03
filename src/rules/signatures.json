@@ -1,0 +1,2380 @@
+[
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "category": "Framework",
+    "website": "https://nextjs.org",
+    "description": "React full-stack framework with App Router, SSR, and RSC.",
+    "htmlPatterns": [
+      "id=\"__next\"",
+      "/_next/static/",
+      "__next_f",
+      "next-route-announcer"
+    ],
+    "scriptPatterns": [
+      "/_next/static/"
+    ],
+    "stylesheetPatterns": [
+      "/_next/static/"
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-powered-by",
+        "pattern": "Next\\.js"
+      },
+      {
+        "name": "x-nextjs-cache",
+        "pattern": ".+"
+      },
+      {
+        "name": "x-matched-path",
+        "pattern": ".+"
+      }
+    ],
+    "globalKeys": [
+      "__NEXT_DATA__",
+      "__next_f"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "Framework",
+    "website": "https://react.dev",
+    "description": "Component-based declarative JavaScript UI library.",
+    "htmlPatterns": [
+      "data-reactroot",
+      "data-reactid",
+      "data-react-helmet"
+    ],
+    "scriptPatterns": [
+      "react\\.production\\.min\\.js",
+      "react-dom",
+      "/react@",
+      "react\\.development\\.js"
+    ],
+    "globalKeys": [
+      "__REACT_FIBER__",
+      "React",
+      "ReactDOM",
+      "__REACT_DEVTOOLS_GLOBAL_HOOK__"
+    ]
+  },
+  {
+    "id": "react-router",
+    "name": "React Router / Remix",
+    "category": "Framework",
+    "website": "https://reactrouter.com",
+    "description": "Nested routing and full-stack web framework for React.",
+    "htmlPatterns": [
+      "__remixContext",
+      "__reactRouterContext",
+      "/build/_assets/"
+    ],
+    "scriptPatterns": [
+      "react-router",
+      "@remix-run"
+    ],
+    "globalKeys": [
+      "__remixContext",
+      "__reactRouterContext",
+      "__reactRouterVersion"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "tanstack-router",
+    "name": "TanStack Router / Start",
+    "category": "Framework",
+    "website": "https://tanstack.com/router",
+    "description": "Type-safe router and full-stack React framework.",
+    "htmlPatterns": [
+      "__TSR_SSR__",
+      "data-tsr"
+    ],
+    "globalKeys": [
+      "__TSR_SSR__",
+      "__TSR__"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "gatsby",
+    "name": "Gatsby",
+    "category": "Framework",
+    "website": "https://gatsbyjs.com",
+    "description": "React-based static and hybrid site generator.",
+    "htmlPatterns": [
+      "id=\"___gatsby\"",
+      "gatsby-image-wrapper"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Gatsby"
+      }
+    ],
+    "globalKeys": [
+      "___gatsby"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "nuxt",
+    "name": "Nuxt",
+    "category": "Framework",
+    "website": "https://nuxt.com",
+    "description": "Full-stack Vue framework powered by Nitro.",
+    "htmlPatterns": [
+      "id=\"__nuxt\"",
+      "/_nuxt/",
+      "data-n-head",
+      "data-nuxt-"
+    ],
+    "scriptPatterns": [
+      "/_nuxt/"
+    ],
+    "stylesheetPatterns": [
+      "/_nuxt/"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Nuxt"
+      }
+    ],
+    "globalKeys": [
+      "__NUXT__",
+      "$nuxt"
+    ],
+    "implies": [
+      "vue"
+    ]
+  },
+  {
+    "id": "vue",
+    "name": "Vue.js",
+    "category": "Framework",
+    "website": "https://vuejs.org",
+    "description": "Progressive component-based JavaScript framework.",
+    "htmlPatterns": [
+      "data-v-[a-f0-9]{6,}",
+      "v-cloak",
+      "data-v-app"
+    ],
+    "scriptPatterns": [
+      "vue\\.global",
+      "vue\\.runtime",
+      "/vue@",
+      "vue\\.esm",
+      "vue\\.min\\.js"
+    ],
+    "globalKeys": [
+      "__VUE_APP__",
+      "__VUE__",
+      "Vue"
+    ]
+  },
+  {
+    "id": "quasar",
+    "name": "Quasar",
+    "category": "Framework",
+    "website": "https://quasar.dev",
+    "description": "Cross-platform Vue framework for web, mobile, and desktop.",
+    "htmlPatterns": [
+      "id=\"q-app\"",
+      "\\bq-layout\\b",
+      "\\bq-page\\b"
+    ],
+    "globalKeys": [
+      "Quasar"
+    ],
+    "implies": [
+      "vue"
+    ]
+  },
+  {
+    "id": "sveltekit",
+    "name": "SvelteKit",
+    "category": "Framework",
+    "website": "https://svelte.dev",
+    "description": "Full-stack application framework powered by Svelte.",
+    "htmlPatterns": [
+      "/_app/immutable/",
+      "data-sveltekit-"
+    ],
+    "scriptPatterns": [
+      "/_app/immutable/"
+    ],
+    "stylesheetPatterns": [
+      "/_app/immutable/"
+    ],
+    "globalKeys": [
+      "__sveltekit"
+    ],
+    "implies": [
+      "svelte"
+    ]
+  },
+  {
+    "id": "svelte",
+    "name": "Svelte",
+    "category": "Framework",
+    "website": "https://svelte.dev",
+    "description": "Compiler-first reactive UI framework.",
+    "htmlPatterns": [
+      "\\bsvelte-[a-z0-9]{5,}\\b",
+      "data-svelte-h"
+    ],
+    "scriptPatterns": [
+      "/svelte@"
+    ],
+    "globalKeys": [
+      "__SVELTE__",
+      "__svelte"
+    ]
+  },
+  {
+    "id": "astro",
+    "name": "Astro",
+    "category": "Framework",
+    "website": "https://astro.build",
+    "description": "Content-driven web framework with Islands Architecture.",
+    "htmlPatterns": [
+      "<astro-island",
+      "data-astro-cid-",
+      "/_astro/",
+      "astro-slot"
+    ],
+    "scriptPatterns": [
+      "/_astro/"
+    ],
+    "stylesheetPatterns": [
+      "/_astro/"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Astro"
+      }
+    ]
+  },
+  {
+    "id": "starlight",
+    "name": "Starlight",
+    "category": "Framework",
+    "website": "https://starlight.astro.build",
+    "description": "Full-featured documentation theme built on Astro.",
+    "htmlPatterns": [
+      "data-has-hero",
+      "sl-markdown-content"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Starlight"
+      }
+    ],
+    "implies": [
+      "astro"
+    ]
+  },
+  {
+    "id": "angular",
+    "name": "Angular",
+    "category": "Framework",
+    "website": "https://angular.dev",
+    "description": "TypeScript web application platform maintained by Google.",
+    "htmlPatterns": [
+      "ng-version=\"",
+      "_nghost-",
+      "_ngcontent-",
+      "<app-root"
+    ],
+    "globalKeys": [
+      "ng",
+      "getAllAngularRootElements"
+    ]
+  },
+  {
+    "id": "angularjs",
+    "name": "AngularJS (1.x)",
+    "category": "Framework",
+    "website": "https://angularjs.org",
+    "description": "Legacy Angular 1.x MVC JavaScript framework.",
+    "htmlPatterns": [
+      "\\bng-app\\b",
+      "\\bng-controller\\b",
+      "\\bng-scope\\b"
+    ],
+    "scriptPatterns": [
+      "angular\\.min\\.js",
+      "/angular\\.js"
+    ],
+    "globalKeys": [
+      "angular"
+    ]
+  },
+  {
+    "id": "analog",
+    "name": "Analog",
+    "category": "Framework",
+    "website": "https://analogjs.org",
+    "description": "Full-stack meta-framework for Angular.",
+    "htmlPatterns": [
+      "<analog-app",
+      "/_analog/"
+    ],
+    "implies": [
+      "angular",
+      "vite"
+    ]
+  },
+  {
+    "id": "solidjs",
+    "name": "SolidJS",
+    "category": "Framework",
+    "website": "https://solidjs.com",
+    "description": "Fine-grained reactive JavaScript UI library.",
+    "htmlPatterns": [
+      "data-hk=\""
+    ],
+    "scriptPatterns": [
+      "solid-js"
+    ],
+    "globalKeys": [
+      "_$HY"
+    ]
+  },
+  {
+    "id": "solidstart",
+    "name": "SolidStart",
+    "category": "Framework",
+    "website": "https://start.solidjs.com",
+    "description": "Full-stack meta-framework powered by SolidJS.",
+    "htmlPatterns": [
+      "/_build/assets/",
+      "data-hk=\"0-"
+    ],
+    "implies": [
+      "solidjs",
+      "vite"
+    ]
+  },
+  {
+    "id": "qwik",
+    "name": "Qwik",
+    "category": "Framework",
+    "website": "https://qwik.dev",
+    "description": "Resumable web framework with O(1) JS hydration.",
+    "htmlPatterns": [
+      "q:container=",
+      "q:version=",
+      "on:click=",
+      "/build/q-"
+    ],
+    "scriptPatterns": [
+      "qwikloader"
+    ],
+    "globalKeys": [
+      "qwikevents"
+    ]
+  },
+  {
+    "id": "preact",
+    "name": "Preact",
+    "category": "Framework",
+    "website": "https://preactjs.com",
+    "description": "Fast 3kB alternative to React with the same modern API.",
+    "scriptPatterns": [
+      "/preact@",
+      "preact\\.module",
+      "preact/hooks"
+    ],
+    "globalKeys": [
+      "preact"
+    ]
+  },
+  {
+    "id": "fresh",
+    "name": "Fresh (Deno)",
+    "category": "Framework",
+    "website": "https://fresh.deno.dev",
+    "description": "Edge-first island framework built for Deno.",
+    "htmlPatterns": [
+      "__FRSH_STATE",
+      "/_frsh/"
+    ],
+    "scriptPatterns": [
+      "/_frsh/"
+    ],
+    "globalKeys": [
+      "__FRSH_STATE"
+    ]
+  },
+  {
+    "id": "lit",
+    "name": "Lit",
+    "category": "Framework",
+    "website": "https://lit.dev",
+    "description": "Lightweight library for fast Web Components.",
+    "htmlPatterns": [
+      "<!--\\?lit\\$",
+      "lit-part"
+    ],
+    "scriptPatterns": [
+      "/lit@",
+      "lit-html",
+      "lit-element"
+    ],
+    "globalKeys": [
+      "litPropertyMetadata"
+    ]
+  },
+  {
+    "id": "stencil",
+    "name": "Stencil",
+    "category": "Framework",
+    "website": "https://stenciljs.com",
+    "description": "Web Components compiler for design systems.",
+    "htmlPatterns": [
+      "data-stencil",
+      "s-id=\""
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Stencil"
+      }
+    ]
+  },
+  {
+    "id": "htmx",
+    "name": "htmx",
+    "category": "Framework",
+    "website": "https://htmx.org",
+    "description": "HTML-first hypermedia interactions via attributes.",
+    "htmlPatterns": [
+      "hx-get=",
+      "hx-post=",
+      "hx-swap=",
+      "hx-target=",
+      "hx-trigger="
+    ],
+    "scriptPatterns": [
+      "htmx\\.org",
+      "htmx\\.min\\.js"
+    ],
+    "globalKeys": [
+      "htmx"
+    ]
+  },
+  {
+    "id": "alpinejs",
+    "name": "Alpine.js",
+    "category": "Framework",
+    "website": "https://alpinejs.dev",
+    "description": "Rugged, minimal reactive behavior directly in HTML.",
+    "htmlPatterns": [
+      "x-data=",
+      "x-show=",
+      "x-bind:"
+    ],
+    "scriptPatterns": [
+      "alpinejs",
+      "alpine\\.min\\.js"
+    ],
+    "globalKeys": [
+      "Alpine"
+    ]
+  },
+  {
+    "id": "hotwire-turbo",
+    "name": "Hotwire Turbo",
+    "category": "Framework",
+    "website": "https://turbo.hotwired.dev",
+    "description": "Fast page updates and streams without heavy SPA JS.",
+    "htmlPatterns": [
+      "<turbo-frame",
+      "<turbo-stream",
+      "data-turbo="
+    ],
+    "scriptPatterns": [
+      "@hotwired/turbo",
+      "turbo\\.es"
+    ],
+    "globalKeys": [
+      "Turbo"
+    ]
+  },
+  {
+    "id": "stimulus",
+    "name": "Stimulus",
+    "category": "Framework",
+    "website": "https://stimulus.hotwired.dev",
+    "description": "Modest JavaScript framework for HTML controllers.",
+    "htmlPatterns": [
+      "data-controller=\"",
+      "data-action=\""
+    ],
+    "globalKeys": [
+      "Stimulus"
+    ]
+  },
+  {
+    "id": "unpoly",
+    "name": "Unpoly",
+    "category": "Framework",
+    "website": "https://unpoly.com",
+    "description": "Unobtrusive progressive enhancement framework for server HTML.",
+    "htmlPatterns": [
+      "up-target=",
+      "up-follow",
+      "up-main"
+    ],
+    "scriptPatterns": [
+      "unpoly"
+    ],
+    "globalKeys": [
+      "up"
+    ]
+  },
+  {
+    "id": "marko",
+    "name": "Marko",
+    "category": "Framework",
+    "website": "https://markojs.com",
+    "description": "Streaming declarative HTML-first UI framework by eBay.",
+    "htmlPatterns": [
+      "data-marko"
+    ],
+    "globalKeys": [
+      "$MG",
+      "$MC"
+    ]
+  },
+  {
+    "id": "ember",
+    "name": "Ember.js",
+    "category": "Framework",
+    "website": "https://emberjs.com",
+    "description": "Batteries-included framework for ambitious web apps.",
+    "htmlPatterns": [
+      "\\bember-view\\b",
+      "data-ember-action"
+    ],
+    "metaPatterns": [
+      {
+        "name": "ember-cli",
+        "pattern": ".+"
+      }
+    ],
+    "globalKeys": [
+      "Ember"
+    ]
+  },
+  {
+    "id": "backbone",
+    "name": "Backbone.js",
+    "category": "Framework",
+    "website": "https://backbonejs.org",
+    "description": "Lightweight MVC models and collections library.",
+    "scriptPatterns": [
+      "backbone[.-]min\\.js",
+      "/backbone\\.js"
+    ],
+    "globalKeys": [
+      "Backbone"
+    ]
+  },
+  {
+    "id": "meteor",
+    "name": "Meteor",
+    "category": "Framework",
+    "website": "https://meteor.com",
+    "description": "Full-stack JavaScript reactive platform.",
+    "htmlPatterns": [
+      "__meteor_runtime_config__"
+    ],
+    "globalKeys": [
+      "Meteor"
+    ]
+  },
+  {
+    "id": "jquery",
+    "name": "jQuery",
+    "category": "Framework",
+    "website": "https://jquery.com",
+    "description": "Classic DOM manipulation and utility library.",
+    "scriptPatterns": [
+      "jquery[.-][0-9.]*?(?:min\\.)?js",
+      "code\\.jquery\\.com",
+      "/jquery\\.js"
+    ],
+    "globalKeys": [
+      "jQuery"
+    ]
+  },
+  {
+    "id": "blazor",
+    "name": "Blazor",
+    "category": "Framework",
+    "website": "https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor",
+    "description": ".NET WebAssembly and Server interactive UI framework.",
+    "htmlPatterns": [
+      "_framework/blazor\\.(web|server|webassembly)\\.js",
+      "blazor-error-ui"
+    ],
+    "scriptPatterns": [
+      "_framework/blazor\\."
+    ],
+    "globalKeys": [
+      "Blazor"
+    ]
+  },
+  {
+    "id": "phoenix-liveview",
+    "name": "Phoenix LiveView",
+    "category": "Framework",
+    "website": "https://hexdocs.pm/phoenix_live_view",
+    "description": "Elixir real-time server-rendered HTML over WebSockets.",
+    "htmlPatterns": [
+      "phx-click=",
+      "phx-submit=",
+      "data-phx-session"
+    ],
+    "globalKeys": [
+      "liveSocket"
+    ]
+  },
+  {
+    "id": "laravel",
+    "name": "Laravel",
+    "category": "Framework",
+    "website": "https://laravel.com",
+    "description": "Full-stack PHP web application framework.",
+    "htmlPatterns": [
+      "wire:id=",
+      "laravel-echo"
+    ],
+    "headerPatterns": [
+      {
+        "name": "set-cookie",
+        "pattern": "laravel_session"
+      }
+    ]
+  },
+  {
+    "id": "laravel-livewire",
+    "name": "Laravel Livewire / Inertia",
+    "category": "Framework",
+    "website": "https://livewire.laravel.com",
+    "description": "Full-stack dynamic interfaces for Laravel.",
+    "htmlPatterns": [
+      "wire:id=",
+      "wire:click=",
+      "data-page=\"\\{&quot;component&quot;"
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-inertia",
+        "pattern": "true"
+      }
+    ],
+    "globalKeys": [
+      "Livewire"
+    ],
+    "implies": [
+      "laravel"
+    ]
+  },
+  {
+    "id": "rails",
+    "name": "Ruby on Rails",
+    "category": "Framework",
+    "website": "https://rubyonrails.org",
+    "description": "Full-stack Ruby web framework.",
+    "htmlPatterns": [
+      "name=\"csrf-param\" content=\"authenticity_token\"",
+      "rails-ujs"
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-runtime",
+        "pattern": "^[0-9.]+$"
+      }
+    ]
+  },
+  {
+    "id": "django",
+    "name": "Django",
+    "category": "Framework",
+    "website": "https://djangoproject.com",
+    "description": "High-level Python web framework.",
+    "htmlPatterns": [
+      "name=\"csrfmiddlewaretoken\"",
+      "/static/admin/"
+    ]
+  },
+  {
+    "id": "aspnet",
+    "name": "ASP.NET",
+    "category": "Framework",
+    "website": "https://dotnet.microsoft.com/apps/aspnet",
+    "description": "Microsoft server-side .NET web framework.",
+    "htmlPatterns": [
+      "__VIEWSTATE",
+      "__doPostBack"
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-powered-by",
+        "pattern": "ASP\\.NET"
+      },
+      {
+        "name": "x-aspnet-version",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "flutter-web",
+    "name": "Flutter Web",
+    "category": "Framework",
+    "website": "https://flutter.dev",
+    "description": "Dart canvas/DOM compiled multi-platform UI framework.",
+    "htmlPatterns": [
+      "flutter_bootstrap\\.js",
+      "flt-glass-pane",
+      "flutter-view"
+    ],
+    "scriptPatterns": [
+      "flutter_bootstrap\\.js",
+      "main\\.dart\\.js"
+    ],
+    "globalKeys": [
+      "_flutter"
+    ]
+  },
+  {
+    "id": "ionic",
+    "name": "Ionic / Capacitor",
+    "category": "Framework",
+    "website": "https://ionicframework.com",
+    "description": "Cross-platform mobile and web UI toolkit.",
+    "htmlPatterns": [
+      "<ion-app",
+      "<ion-content",
+      "<ion-button"
+    ],
+    "scriptPatterns": [
+      "@ionic/core",
+      "ionic\\.esm\\.js"
+    ],
+    "globalKeys": [
+      "Ionic",
+      "Capacitor"
+    ]
+  },
+  {
+    "id": "docusaurus",
+    "name": "Docusaurus",
+    "category": "Framework",
+    "website": "https://docusaurus.io",
+    "description": "Static documentation framework built on React.",
+    "htmlPatterns": [
+      "id=\"__docusaurus\"",
+      "docusaurus-mt-lg"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Docusaurus"
+      }
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "vitepress",
+    "name": "VitePress",
+    "category": "Framework",
+    "website": "https://vitepress.dev",
+    "description": "Vite and Vue powered static documentation generator.",
+    "htmlPatterns": [
+      "\\bVPNav\\b",
+      "\\bVPDoc\\b"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "VitePress"
+      }
+    ],
+    "implies": [
+      "vue",
+      "vite"
+    ]
+  },
+  {
+    "id": "hugo",
+    "name": "Hugo",
+    "category": "Framework",
+    "website": "https://gohugo.io",
+    "description": "Fast Go-based static site generator.",
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Hugo"
+      }
+    ]
+  },
+  {
+    "id": "jekyll",
+    "name": "Jekyll",
+    "category": "Framework",
+    "website": "https://jekyllrb.com",
+    "description": "Ruby static site generator used with GitHub Pages.",
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Jekyll"
+      }
+    ]
+  },
+  {
+    "id": "eleventy",
+    "name": "Eleventy (11ty)",
+    "category": "Framework",
+    "website": "https://11ty.dev",
+    "description": "Simpler static site generator in JavaScript.",
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Eleventy"
+      }
+    ]
+  },
+  {
+    "id": "hexo",
+    "name": "Hexo",
+    "category": "Framework",
+    "website": "https://hexo.io",
+    "description": "Fast Node.js blog framework.",
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Hexo"
+      }
+    ]
+  },
+  {
+    "id": "mkdocs",
+    "name": "MkDocs",
+    "category": "Framework",
+    "website": "https://mkdocs.org",
+    "description": "Python static documentation generator.",
+    "htmlPatterns": [
+      "\\bmd-header\\b",
+      "\\bmd-sidebar\\b"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "mkdocs"
+      }
+    ]
+  },
+  {
+    "id": "sphinx",
+    "name": "Sphinx",
+    "category": "Framework",
+    "website": "https://sphinx-doc.org",
+    "description": "Python documentation generator for technical docs.",
+    "htmlPatterns": [
+      "\\bsphinxsidebar\\b",
+      "\\bwy-nav-side\\b"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Sphinx"
+      }
+    ]
+  },
+  {
+    "id": "redux",
+    "name": "Redux",
+    "category": "Framework",
+    "website": "https://redux.js.org",
+    "description": "Predictable state container for JavaScript apps.",
+    "globalKeys": [
+      "__REDUX_DEVTOOLS_EXTENSION__"
+    ]
+  },
+  {
+    "id": "tailwindcss",
+    "name": "Tailwind CSS",
+    "category": "UI & CSS",
+    "website": "https://tailwindcss.com",
+    "description": "Utility-first CSS framework for custom interfaces.",
+    "htmlPatterns": [
+      "\\b(text-slate-|bg-slate-|bg-zinc-|text-zinc-|space-y-\\d|tracking-tight|sm:flex|md:grid|lg:px-)\\b"
+    ],
+    "cssPatterns": [
+      "__TAILWIND_CSS__",
+      "--tw-ring-offset",
+      "--tw-translate-x",
+      "--tw-border-spacing",
+      "--tw-shadow"
+    ],
+    "scriptPatterns": [
+      "cdn\\.tailwindcss\\.com"
+    ]
+  },
+  {
+    "id": "unocss",
+    "name": "UnoCSS",
+    "category": "UI & CSS",
+    "website": "https://unocss.dev",
+    "description": "Instant on-demand atomic CSS engine.",
+    "cssPatterns": [
+      "--un-rotate",
+      "--un-scale-x",
+      "--un-translate-x"
+    ]
+  },
+  {
+    "id": "shadcn",
+    "name": "shadcn/ui",
+    "category": "UI & CSS",
+    "website": "https://ui.shadcn.com",
+    "description": "Accessible copy-and-own UI primitives built on Radix and Tailwind.",
+    "htmlPatterns": [
+      "data-slot=\"(button|card|dialog|badge)\""
+    ],
+    "implies": [
+      "tailwindcss",
+      "react"
+    ]
+  },
+  {
+    "id": "radix-ui",
+    "name": "Radix UI",
+    "category": "UI & CSS",
+    "website": "https://radix-ui.com",
+    "description": "Unstyled accessible UI primitives for React.",
+    "htmlPatterns": [
+      "data-radix-popper",
+      "data-radix-collection-item",
+      "id=\"radix-:"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "headless-ui",
+    "name": "Headless UI",
+    "category": "UI & CSS",
+    "website": "https://headlessui.com",
+    "description": "Unstyled accessible UI components for Tailwind CSS.",
+    "htmlPatterns": [
+      "data-headlessui-state"
+    ]
+  },
+  {
+    "id": "bootstrap",
+    "name": "Bootstrap",
+    "category": "UI & CSS",
+    "website": "https://getbootstrap.com",
+    "description": "Responsive grid and component CSS toolkit.",
+    "htmlPatterns": [
+      "\\b(navbar-toggler|container-fluid|col-md-\\d+)\\b"
+    ],
+    "cssPatterns": [
+      "--bs-primary",
+      "--bs-body-font-family"
+    ],
+    "scriptPatterns": [
+      "bootstrap\\.bundle",
+      "bootstrap\\.min\\.js"
+    ],
+    "stylesheetPatterns": [
+      "bootstrap\\.min\\.css",
+      "bootstrap\\.css"
+    ]
+  },
+  {
+    "id": "mui",
+    "name": "Material UI (MUI)",
+    "category": "UI & CSS",
+    "website": "https://mui.com",
+    "description": "React implementation of Material Design components.",
+    "htmlPatterns": [
+      "\\bMuiButton-",
+      "\\bMuiBox-",
+      "data-emotion=\"mui"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "chakra-ui",
+    "name": "Chakra UI",
+    "category": "UI & CSS",
+    "website": "https://chakra-ui.com",
+    "description": "Modular accessible React component library.",
+    "htmlPatterns": [
+      "\\bchakra-[a-z0-9-]+"
+    ],
+    "cssPatterns": [
+      "--chakra-colors-",
+      "--chakra-space-"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "antd",
+    "name": "Ant Design",
+    "category": "UI & CSS",
+    "website": "https://ant.design",
+    "description": "Enterprise-class React UI design system.",
+    "htmlPatterns": [
+      "\\bant-btn\\b",
+      "\\bant-layout\\b"
+    ],
+    "cssPatterns": [
+      "--ant-primary-color"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "mantine",
+    "name": "Mantine",
+    "category": "UI & CSS",
+    "website": "https://mantine.dev",
+    "description": "Full-featured React hooks and UI components.",
+    "htmlPatterns": [
+      "\\bmantine-[a-z0-9-]+",
+      "data-mantine-color-scheme"
+    ],
+    "cssPatterns": [
+      "--mantine-color-"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "daisyui",
+    "name": "daisyUI",
+    "category": "UI & CSS",
+    "website": "https://daisyui.com",
+    "description": "Semantic component class plugin for Tailwind CSS.",
+    "htmlPatterns": [
+      "\\b(drawer-toggle|navbar-start|btn-accent)\\b"
+    ],
+    "cssPatterns": [
+      "--rounded-box",
+      "--fallback-p"
+    ],
+    "implies": [
+      "tailwindcss"
+    ]
+  },
+  {
+    "id": "flowbite",
+    "name": "Flowbite",
+    "category": "UI & CSS",
+    "website": "https://flowbite.com",
+    "description": "Interactive Tailwind CSS UI component library.",
+    "scriptPatterns": [
+      "flowbite"
+    ],
+    "stylesheetPatterns": [
+      "flowbite"
+    ],
+    "implies": [
+      "tailwindcss"
+    ]
+  },
+  {
+    "id": "vuetify",
+    "name": "Vuetify",
+    "category": "UI & CSS",
+    "website": "https://vuetifyjs.com",
+    "description": "Material Design component framework for Vue.",
+    "htmlPatterns": [
+      "\\bv-application\\b",
+      "\\bv-btn\\b",
+      "\\bv-main\\b"
+    ],
+    "implies": [
+      "vue"
+    ]
+  },
+  {
+    "id": "bulma",
+    "name": "Bulma",
+    "category": "UI & CSS",
+    "website": "https://bulma.io",
+    "description": "Modern Flexbox-based CSS framework.",
+    "htmlPatterns": [
+      "\\b(is-primary\\b[^\"]*\\bbutton|hero-body|is-multiline)\\b"
+    ],
+    "cssPatterns": [
+      "--bulma-primary"
+    ],
+    "stylesheetPatterns": [
+      "bulma\\.min\\.css",
+      "/bulma\\.css"
+    ]
+  },
+  {
+    "id": "pico-css",
+    "name": "Pico CSS",
+    "category": "UI & CSS",
+    "website": "https://picocss.com",
+    "description": "Minimal semantic CSS framework.",
+    "stylesheetPatterns": [
+      "pico\\.min\\.css",
+      "@picocss/pico"
+    ],
+    "cssPatterns": [
+      "--pico-"
+    ]
+  },
+  {
+    "id": "styled-components",
+    "name": "styled-components",
+    "category": "UI & CSS",
+    "website": "https://styled-components.com",
+    "description": "CSS-in-JS tagged template styling for React.",
+    "htmlPatterns": [
+      "data-styled=\"active\"",
+      "sc-component-id"
+    ],
+    "implies": [
+      "react"
+    ]
+  },
+  {
+    "id": "emotion",
+    "name": "Emotion",
+    "category": "UI & CSS",
+    "website": "https://emotion.sh",
+    "description": "Performant CSS-in-JS library.",
+    "htmlPatterns": [
+      "data-emotion="
+    ]
+  },
+  {
+    "id": "framer-motion",
+    "name": "Motion / Framer Motion",
+    "category": "UI & CSS",
+    "website": "https://motion.dev",
+    "description": "Production animation library for React and the web.",
+    "htmlPatterns": [
+      "data-framer-appear-id",
+      "data-projection-id"
+    ]
+  },
+  {
+    "id": "gsap",
+    "name": "GSAP",
+    "category": "UI & CSS",
+    "website": "https://gsap.com",
+    "description": "High-performance JavaScript animation engine.",
+    "scriptPatterns": [
+      "gsap\\.min\\.js",
+      "/gsap@"
+    ],
+    "globalKeys": [
+      "gsap"
+    ]
+  },
+  {
+    "id": "lottie",
+    "name": "Lottie",
+    "category": "UI & CSS",
+    "website": "https://airbnb.io/lottie",
+    "description": "Vector animation player for JSON animations.",
+    "htmlPatterns": [
+      "<lottie-player",
+      "<dotlottie-player"
+    ],
+    "scriptPatterns": [
+      "lottie-player",
+      "lottie\\.min\\.js"
+    ],
+    "globalKeys": [
+      "lottie"
+    ]
+  },
+  {
+    "id": "threejs",
+    "name": "Three.js",
+    "category": "UI & CSS",
+    "website": "https://threejs.org",
+    "description": "WebGL and WebGPU 3D graphics engine.",
+    "scriptPatterns": [
+      "three\\.min\\.js",
+      "three\\.module",
+      "/three@"
+    ],
+    "globalKeys": [
+      "THREE"
+    ]
+  },
+  {
+    "id": "pixijs",
+    "name": "PixiJS",
+    "category": "UI & CSS",
+    "website": "https://pixijs.com",
+    "description": "Fast 2D WebGL renderer for interactive graphics.",
+    "scriptPatterns": [
+      "pixi\\.min\\.js",
+      "/pixi\\.js"
+    ],
+    "globalKeys": [
+      "PIXI"
+    ]
+  },
+  {
+    "id": "chartjs",
+    "name": "Chart.js",
+    "category": "UI & CSS",
+    "website": "https://chartjs.org",
+    "description": "HTML5 Canvas charting library.",
+    "scriptPatterns": [
+      "chart\\.js",
+      "chart\\.umd"
+    ],
+    "globalKeys": [
+      "Chart"
+    ]
+  },
+  {
+    "id": "echarts",
+    "name": "Apache ECharts",
+    "category": "UI & CSS",
+    "website": "https://echarts.apache.org",
+    "description": "Interactive declarative visualization library.",
+    "htmlPatterns": [
+      "_echarts_instance_"
+    ],
+    "scriptPatterns": [
+      "echarts\\.min\\.js"
+    ],
+    "globalKeys": [
+      "echarts"
+    ]
+  },
+  {
+    "id": "d3",
+    "name": "D3.js",
+    "category": "UI & CSS",
+    "website": "https://d3js.org",
+    "description": "Data-driven document visualization library.",
+    "scriptPatterns": [
+      "d3\\.min\\.js",
+      "/d3@"
+    ],
+    "globalKeys": [
+      "d3"
+    ]
+  },
+  {
+    "id": "leaflet",
+    "name": "Leaflet",
+    "category": "UI & CSS",
+    "website": "https://leafletjs.com",
+    "description": "Mobile-friendly interactive maps library.",
+    "htmlPatterns": [
+      "\\bleaflet-container\\b"
+    ],
+    "scriptPatterns": [
+      "leaflet\\.js"
+    ],
+    "stylesheetPatterns": [
+      "leaflet\\.css"
+    ]
+  },
+  {
+    "id": "mapbox",
+    "name": "Mapbox GL JS",
+    "category": "UI & CSS",
+    "website": "https://mapbox.com",
+    "description": "Vector tile WebGL mapping engine.",
+    "htmlPatterns": [
+      "\\bmapboxgl-map\\b"
+    ],
+    "scriptPatterns": [
+      "mapbox-gl\\.js"
+    ],
+    "stylesheetPatterns": [
+      "mapbox-gl\\.css"
+    ],
+    "globalKeys": [
+      "mapboxgl"
+    ]
+  },
+  {
+    "id": "swiper",
+    "name": "Swiper",
+    "category": "UI & CSS",
+    "website": "https://swiperjs.com",
+    "description": "Modern mobile touch slider.",
+    "htmlPatterns": [
+      "\\bswiper-wrapper\\b",
+      "\\bswiper-slide\\b"
+    ],
+    "scriptPatterns": [
+      "swiper-bundle"
+    ],
+    "stylesheetPatterns": [
+      "swiper-bundle"
+    ],
+    "globalKeys": [
+      "Swiper"
+    ]
+  },
+  {
+    "id": "lucide",
+    "name": "Lucide Icons",
+    "category": "UI & CSS",
+    "website": "https://lucide.dev",
+    "description": "Clean open-source SVG icon set.",
+    "htmlPatterns": [
+      "\\blucide\\s+lucide-",
+      "data-lucide="
+    ],
+    "scriptPatterns": [
+      "lucide\\.min\\.js",
+      "/lucide@"
+    ]
+  },
+  {
+    "id": "fontawesome",
+    "name": "Font Awesome",
+    "category": "UI & CSS",
+    "website": "https://fontawesome.com",
+    "description": "Vector icon library and CSS toolkit.",
+    "htmlPatterns": [
+      "\\b(fa-solid|fa-regular|fa-brands|fas fa-)\\b"
+    ],
+    "scriptPatterns": [
+      "kit\\.fontawesome\\.com"
+    ],
+    "stylesheetPatterns": [
+      "font-awesome",
+      "fontawesome"
+    ]
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "category": "Build & Runtime",
+    "website": "https://vite.dev",
+    "description": "Next-generation ES module frontend build tool.",
+    "htmlPatterns": [
+      "/@vite/client",
+      "type=\"module\" crossorigin src=\"/assets/"
+    ],
+    "scriptPatterns": [
+      "/@vite/client",
+      "/assets/index-[a-zA-Z0-9_-]+\\.js"
+    ],
+    "stylesheetPatterns": [
+      "/assets/index-[a-zA-Z0-9_-]+\\.css"
+    ]
+  },
+  {
+    "id": "webpack",
+    "name": "Webpack",
+    "category": "Build & Runtime",
+    "website": "https://webpack.js.org",
+    "description": "Static module bundler for JavaScript applications.",
+    "htmlPatterns": [
+      "webpackChunk",
+      "webpackJsonp"
+    ],
+    "globalKeys": [
+      "webpackChunk",
+      "webpackJsonp"
+    ]
+  },
+  {
+    "id": "turbopack",
+    "name": "Turbopack",
+    "category": "Build & Runtime",
+    "website": "https://turbo.build/pack",
+    "description": "Rust-powered incremental bundler.",
+    "htmlPatterns": [
+      "turbopack",
+      "__turbopack_"
+    ]
+  },
+  {
+    "id": "parcel",
+    "name": "Parcel",
+    "category": "Build & Runtime",
+    "website": "https://parceljs.org",
+    "description": "Zero-configuration web application bundler.",
+    "htmlPatterns": [
+      "parcelRequire"
+    ],
+    "globalKeys": [
+      "parcelRequire"
+    ]
+  },
+  {
+    "id": "rspack",
+    "name": "Rspack",
+    "category": "Build & Runtime",
+    "website": "https://rspack.dev",
+    "description": "High-performance Rust-based web bundler.",
+    "htmlPatterns": [
+      "__rspack_"
+    ]
+  },
+  {
+    "id": "wasm",
+    "name": "WebAssembly",
+    "category": "Build & Runtime",
+    "website": "https://webassembly.org",
+    "description": "Binary instruction format for near-native browser execution.",
+    "scriptPatterns": [
+      "\\.wasm(\\?|$)"
+    ],
+    "stylesheetPatterns": [
+      "\\.wasm(\\?|$)"
+    ]
+  },
+  {
+    "id": "pwa",
+    "name": "Progressive Web App (PWA)",
+    "category": "Build & Runtime",
+    "website": "https://web.dev/progressive-web-apps",
+    "description": "Installable web app with manifest and offline support.",
+    "htmlPatterns": [
+      "<link[^>]+rel=[\"']manifest[\"']"
+    ]
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "category": "Hosting & CDN",
+    "website": "https://vercel.com",
+    "description": "Frontend cloud edge network and serverless hosting.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "^Vercel$"
+      },
+      {
+        "name": "x-vercel-id",
+        "pattern": ".+"
+      },
+      {
+        "name": "x-vercel-cache",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "category": "Hosting & CDN",
+    "website": "https://cloudflare.com",
+    "description": "Global CDN, reverse proxy, WAF, and Workers edge.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "cloudflare"
+      },
+      {
+        "name": "cf-ray",
+        "pattern": ".+"
+      },
+      {
+        "name": "cf-cache-status",
+        "pattern": ".+"
+      }
+    ],
+    "scriptPatterns": [
+      "challenges\\.cloudflare\\.com",
+      "static\\.cloudflareinsights\\.com"
+    ]
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "category": "Hosting & CDN",
+    "website": "https://netlify.com",
+    "description": "Composable web hosting and edge functions.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "Netlify"
+      },
+      {
+        "name": "x-nf-request-id",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "aws-cloudfront",
+    "name": "AWS CloudFront",
+    "category": "Hosting & CDN",
+    "website": "https://aws.amazon.com/cloudfront",
+    "description": "Amazon Web Services global CDN.",
+    "headerPatterns": [
+      {
+        "name": "via",
+        "pattern": "CloudFront"
+      },
+      {
+        "name": "x-amz-cf-id",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "fastly",
+    "name": "Fastly",
+    "category": "Hosting & CDN",
+    "website": "https://fastly.com",
+    "description": "Programmable edge cloud and CDN platform.",
+    "headerPatterns": [
+      {
+        "name": "x-served-by",
+        "pattern": "cache-"
+      },
+      {
+        "name": "via",
+        "pattern": "varnish"
+      }
+    ]
+  },
+  {
+    "id": "akamai",
+    "name": "Akamai",
+    "category": "Hosting & CDN",
+    "website": "https://akamai.com",
+    "description": "Enterprise edge delivery and security network.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "AkamaiGHost"
+      },
+      {
+        "name": "x-akamai-transformed",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "bunnycdn",
+    "name": "BunnyCDN",
+    "category": "Hosting & CDN",
+    "website": "https://bunny.net",
+    "description": "High-speed global edge CDN and storage.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "BunnyCDN"
+      },
+      {
+        "name": "cdn-pullzone",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "github-pages",
+    "name": "GitHub Pages",
+    "category": "Hosting & CDN",
+    "website": "https://pages.github.com",
+    "description": "Static hosting directly from GitHub repositories.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "GitHub\\.com"
+      },
+      {
+        "name": "x-github-request-id",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "flyio",
+    "name": "Fly.io",
+    "category": "Hosting & CDN",
+    "website": "https://fly.io",
+    "description": "Globally distributed container and micro-VM runtime.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "^Fly/"
+      },
+      {
+        "name": "fly-request-id",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "render",
+    "name": "Render",
+    "category": "Hosting & CDN",
+    "website": "https://render.com",
+    "description": "Cloud application and static site hosting.",
+    "headerPatterns": [
+      {
+        "name": "x-render-origin-server",
+        "pattern": ".+"
+      }
+    ]
+  },
+  {
+    "id": "jsdelivr",
+    "name": "jsDelivr",
+    "category": "Hosting & CDN",
+    "website": "https://jsdelivr.com",
+    "description": "Open-source multi-CDN for npm and GitHub.",
+    "scriptPatterns": [
+      "cdn\\.jsdelivr\\.net"
+    ],
+    "stylesheetPatterns": [
+      "cdn\\.jsdelivr\\.net"
+    ]
+  },
+  {
+    "id": "nginx",
+    "name": "Nginx",
+    "category": "Hosting & CDN",
+    "website": "https://nginx.org",
+    "description": "High-performance HTTP server and reverse proxy.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "nginx"
+      }
+    ]
+  },
+  {
+    "id": "apache",
+    "name": "Apache HTTP Server",
+    "category": "Hosting & CDN",
+    "website": "https://httpd.apache.org",
+    "description": "Open-source cross-platform web server.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "Apache"
+      }
+    ]
+  },
+  {
+    "id": "caddy",
+    "name": "Caddy",
+    "category": "Hosting & CDN",
+    "website": "https://caddyserver.com",
+    "description": "Automatic HTTPS web server written in Go.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "^Caddy$"
+      }
+    ]
+  },
+  {
+    "id": "litespeed",
+    "name": "LiteSpeed",
+    "category": "Hosting & CDN",
+    "website": "https://litespeedtech.com",
+    "description": "High-concurrency HTTP/3 web server.",
+    "headerPatterns": [
+      {
+        "name": "server",
+        "pattern": "LiteSpeed"
+      }
+    ]
+  },
+  {
+    "id": "wordpress",
+    "name": "WordPress",
+    "category": "CMS & Commerce",
+    "website": "https://wordpress.org",
+    "description": "Open-source PHP content management system.",
+    "htmlPatterns": [
+      "/wp-content/",
+      "/wp-includes/"
+    ],
+    "scriptPatterns": [
+      "/wp-content/",
+      "/wp-includes/"
+    ],
+    "stylesheetPatterns": [
+      "/wp-content/",
+      "/wp-includes/"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "WordPress"
+      }
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-pingback",
+        "pattern": "xmlrpc\\.php"
+      }
+    ]
+  },
+  {
+    "id": "woocommerce",
+    "name": "WooCommerce",
+    "category": "CMS & Commerce",
+    "website": "https://woocommerce.com",
+    "description": "Open-source e-commerce plugin for WordPress.",
+    "htmlPatterns": [
+      "woocommerce-",
+      "/plugins/woocommerce/"
+    ],
+    "stylesheetPatterns": [
+      "/plugins/woocommerce/"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "WooCommerce"
+      }
+    ],
+    "implies": [
+      "wordpress"
+    ]
+  },
+  {
+    "id": "elementor",
+    "name": "Elementor",
+    "category": "CMS & Commerce",
+    "website": "https://elementor.com",
+    "description": "Visual WordPress page builder.",
+    "htmlPatterns": [
+      "\\belementor-page\\b",
+      "/plugins/elementor/"
+    ],
+    "stylesheetPatterns": [
+      "/plugins/elementor/"
+    ],
+    "implies": [
+      "wordpress"
+    ]
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify",
+    "category": "CMS & Commerce",
+    "website": "https://shopify.com",
+    "description": "Hosted e-commerce platform and storefront engine.",
+    "htmlPatterns": [
+      "cdn\\.shopify\\.com",
+      "Shopify\\.theme"
+    ],
+    "scriptPatterns": [
+      "cdn\\.shopify\\.com"
+    ],
+    "stylesheetPatterns": [
+      "cdn\\.shopify\\.com"
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-shopid",
+        "pattern": ".+"
+      }
+    ],
+    "globalKeys": [
+      "Shopify"
+    ]
+  },
+  {
+    "id": "magento",
+    "name": "Magento / Adobe Commerce",
+    "category": "CMS & Commerce",
+    "website": "https://business.adobe.com/products/magento/magento-commerce.html",
+    "description": "Enterprise PHP e-commerce platform.",
+    "htmlPatterns": [
+      "/mage/",
+      "text/x-magento-init"
+    ],
+    "globalKeys": [
+      "Mage"
+    ]
+  },
+  {
+    "id": "bigcommerce",
+    "name": "BigCommerce",
+    "category": "CMS & Commerce",
+    "website": "https://bigcommerce.com",
+    "description": "SaaS e-commerce storefront platform.",
+    "htmlPatterns": [
+      "cdn11\\.bigcommerce\\.com"
+    ],
+    "globalKeys": [
+      "BCData"
+    ]
+  },
+  {
+    "id": "webflow",
+    "name": "Webflow",
+    "category": "CMS & Commerce",
+    "website": "https://webflow.com",
+    "description": "Visual web development and CMS hosting platform.",
+    "htmlPatterns": [
+      "data-wf-site=",
+      "data-wf-page=",
+      "website-files\\.com"
+    ],
+    "stylesheetPatterns": [
+      "website-files\\.com"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Webflow"
+      }
+    ]
+  },
+  {
+    "id": "framer",
+    "name": "Framer",
+    "category": "CMS & Commerce",
+    "website": "https://framer.com",
+    "description": "Interactive web publishing platform.",
+    "htmlPatterns": [
+      "framerusercontent\\.com",
+      "data-framer-hydrate-v2"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Framer"
+      }
+    ]
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "category": "CMS & Commerce",
+    "website": "https://ghost.org",
+    "description": "Open-source publishing and membership CMS.",
+    "htmlPatterns": [
+      "ghost-portal",
+      "/assets/built/"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Ghost"
+      }
+    ]
+  },
+  {
+    "id": "wix",
+    "name": "Wix",
+    "category": "CMS & Commerce",
+    "website": "https://wix.com",
+    "description": "Managed website builder and hosting platform.",
+    "htmlPatterns": [
+      "static\\.wixstatic\\.com",
+      "wix-thunderbolt"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Wix\\.com"
+      }
+    ]
+  },
+  {
+    "id": "squarespace",
+    "name": "Squarespace",
+    "category": "CMS & Commerce",
+    "website": "https://squarespace.com",
+    "description": "Hosted website and commerce platform.",
+    "htmlPatterns": [
+      "static1\\.squarespace\\.com",
+      "squarespace-cdn"
+    ]
+  },
+  {
+    "id": "drupal",
+    "name": "Drupal",
+    "category": "CMS & Commerce",
+    "website": "https://drupal.org",
+    "description": "Modular enterprise content management framework.",
+    "htmlPatterns": [
+      "/sites/default/files/",
+      "drupal-settings-json"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Drupal"
+      }
+    ],
+    "headerPatterns": [
+      {
+        "name": "x-generator",
+        "pattern": "Drupal"
+      }
+    ],
+    "globalKeys": [
+      "Drupal"
+    ]
+  },
+  {
+    "id": "joomla",
+    "name": "Joomla",
+    "category": "CMS & Commerce",
+    "website": "https://joomla.org",
+    "description": "Open-source PHP content management system.",
+    "htmlPatterns": [
+      "/media/jui/",
+      "/components/com_"
+    ],
+    "metaPatterns": [
+      {
+        "name": "generator",
+        "pattern": "Joomla"
+      }
+    ],
+    "globalKeys": [
+      "Joomla"
+    ]
+  },
+  {
+    "id": "sanity",
+    "name": "Sanity",
+    "category": "CMS & Commerce",
+    "website": "https://sanity.io",
+    "description": "Composable structured content headless CMS.",
+    "htmlPatterns": [
+      "cdn\\.sanity\\.io"
+    ]
+  },
+  {
+    "id": "contentful",
+    "name": "Contentful",
+    "category": "CMS & Commerce",
+    "website": "https://contentful.com",
+    "description": "API-first headless content platform.",
+    "htmlPatterns": [
+      "images\\.ctfassets\\.net",
+      "cdn\\.contentful\\.com"
+    ]
+  },
+  {
+    "id": "storyblok",
+    "name": "Storyblok",
+    "category": "CMS & Commerce",
+    "website": "https://storyblok.com",
+    "description": "Visual headless CMS for developers and marketers.",
+    "htmlPatterns": [
+      "a\\.storyblok\\.com"
+    ]
+  },
+  {
+    "id": "graphql",
+    "name": "GraphQL / Apollo",
+    "category": "Backend & Auth",
+    "website": "https://graphql.org",
+    "description": "Typed API query language and runtime.",
+    "htmlPatterns": [
+      "__APOLLO_STATE__",
+      "__RELAY_STORE__"
+    ],
+    "globalKeys": [
+      "__APOLLO_CLIENT__",
+      "__APOLLO_STATE__"
+    ]
+  },
+  {
+    "id": "socketio",
+    "name": "Socket.IO",
+    "category": "Backend & Auth",
+    "website": "https://socket.io",
+    "description": "Bidirectional low-latency WebSocket event engine.",
+    "scriptPatterns": [
+      "socket\\.io\\.min\\.js",
+      "/socket\\.io/"
+    ],
+    "globalKeys": [
+      "io"
+    ]
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "category": "Backend & Auth",
+    "website": "https://supabase.com",
+    "description": "Open-source Postgres backend, auth, and realtime platform.",
+    "htmlPatterns": [
+      "\\.supabase\\.co"
+    ],
+    "scriptPatterns": [
+      "@supabase/supabase-js"
+    ]
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "category": "Backend & Auth",
+    "website": "https://firebase.google.com",
+    "description": "Google app backend, Firestore, and auth suite.",
+    "htmlPatterns": [
+      "firebaseapp\\.com",
+      "firebasestorage\\.googleapis\\.com"
+    ],
+    "scriptPatterns": [
+      "/__/firebase/",
+      "gstatic\\.com/firebasejs"
+    ],
+    "globalKeys": [
+      "firebase"
+    ]
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk",
+    "category": "Backend & Auth",
+    "website": "https://clerk.com",
+    "description": "Drop-in authentication and user management.",
+    "scriptPatterns": [
+      "clerk\\.browser\\.js",
+      "clerk\\.accounts\\.dev"
+    ],
+    "globalKeys": [
+      "Clerk"
+    ]
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0",
+    "category": "Backend & Auth",
+    "website": "https://auth0.com",
+    "description": "Identity and authentication platform.",
+    "scriptPatterns": [
+      "cdn\\.auth0\\.com"
+    ],
+    "globalKeys": [
+      "auth0"
+    ]
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "category": "Backend & Auth",
+    "website": "https://stripe.com",
+    "description": "Online payment processing infrastructure.",
+    "scriptPatterns": [
+      "js\\.stripe\\.com/v3"
+    ],
+    "globalKeys": [
+      "Stripe"
+    ]
+  },
+  {
+    "id": "paypal",
+    "name": "PayPal",
+    "category": "Backend & Auth",
+    "website": "https://paypal.com",
+    "description": "Online checkout and digital wallet SDK.",
+    "scriptPatterns": [
+      "paypal\\.com/sdk/js"
+    ],
+    "globalKeys": [
+      "paypal"
+    ]
+  },
+  {
+    "id": "paddle",
+    "name": "Paddle",
+    "category": "Backend & Auth",
+    "website": "https://paddle.com",
+    "description": "Merchant-of-record SaaS billing platform.",
+    "scriptPatterns": [
+      "cdn\\.paddle\\.com"
+    ],
+    "globalKeys": [
+      "Paddle"
+    ]
+  },
+  {
+    "id": "turnstile",
+    "name": "Cloudflare Turnstile",
+    "category": "Backend & Auth",
+    "website": "https://cloudflare.com/products/turnstile",
+    "description": "Privacy-preserving CAPTCHA replacement.",
+    "htmlPatterns": [
+      "\\bcf-turnstile\\b"
+    ],
+    "scriptPatterns": [
+      "challenges\\.cloudflare\\.com/turnstile"
+    ],
+    "globalKeys": [
+      "turnstile"
+    ]
+  },
+  {
+    "id": "recaptcha",
+    "name": "Google reCAPTCHA",
+    "category": "Backend & Auth",
+    "website": "https://www.google.com/recaptcha",
+    "description": "Bot detection and spam protection challenge.",
+    "htmlPatterns": [
+      "\\bg-recaptcha\\b"
+    ],
+    "scriptPatterns": [
+      "google\\.com/recaptcha/api\\.js"
+    ],
+    "globalKeys": [
+      "grecaptcha"
+    ]
+  },
+  {
+    "id": "hcaptcha",
+    "name": "hCaptcha",
+    "category": "Backend & Auth",
+    "website": "https://hcaptcha.com",
+    "description": "Privacy-focused bot mitigation suite.",
+    "htmlPatterns": [
+      "\\bh-captcha\\b"
+    ],
+    "scriptPatterns": [
+      "js\\.hcaptcha\\.com"
+    ],
+    "globalKeys": [
+      "hcaptcha"
+    ]
+  },
+  {
+    "id": "express",
+    "name": "Express.js",
+    "category": "Backend & Auth",
+    "website": "https://expressjs.com",
+    "description": "Minimal Node.js web application framework.",
+    "headerPatterns": [
+      {
+        "name": "x-powered-by",
+        "pattern": "^Express$"
+      }
+    ]
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "category": "Backend & Auth",
+    "website": "https://php.net",
+    "description": "Server-side scripting language powering modern web backends.",
+    "headerPatterns": [
+      {
+        "name": "x-powered-by",
+        "pattern": "PHP"
+      }
+    ]
+  },
+  {
+    "id": "google-fonts",
+    "name": "Google Fonts",
+    "category": "Analytics & Media",
+    "website": "https://fonts.google.com",
+    "description": "Hosted open-source web typography CDN.",
+    "htmlPatterns": [
+      "fonts\\.googleapis\\.com",
+      "fonts\\.gstatic\\.com"
+    ],
+    "stylesheetPatterns": [
+      "fonts\\.googleapis\\.com"
+    ]
+  },
+  {
+    "id": "adobe-fonts",
+    "name": "Adobe Fonts (Typekit)",
+    "category": "Analytics & Media",
+    "website": "https://fonts.adobe.com",
+    "description": "Hosted commercial web font service.",
+    "stylesheetPatterns": [
+      "use\\.typekit\\.net"
+    ],
+    "scriptPatterns": [
+      "use\\.typekit\\.net"
+    ]
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "category": "Analytics & Media",
+    "website": "https://sentry.io",
+    "description": "Application error tracking and performance monitoring.",
+    "scriptPatterns": [
+      "browser\\.sentry-cdn\\.com",
+      "sentry\\.io"
+    ],
+    "globalKeys": [
+      "__SENTRY__",
+      "Sentry"
+    ]
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog RUM",
+    "category": "Analytics & Media",
+    "website": "https://datadoghq.com",
+    "description": "Real user monitoring and frontend telemetry.",
+    "scriptPatterns": [
+      "datadoghq-browser-agent",
+      "datadog-rum"
+    ],
+    "globalKeys": [
+      "DD_RUM"
+    ]
+  },
+  {
+    "id": "posthog",
+    "name": "PostHog",
+    "category": "Analytics & Media",
+    "website": "https://posthog.com",
+    "description": "Open-source product analytics and session replay.",
+    "scriptPatterns": [
+      "app\\.posthog\\.com",
+      "us\\.i\\.posthog\\.com",
+      "eu\\.i\\.posthog\\.com"
+    ],
+    "globalKeys": [
+      "posthog"
+    ]
+  },
+  {
+    "id": "plausible",
+    "name": "Plausible Analytics",
+    "category": "Analytics & Media",
+    "website": "https://plausible.io",
+    "description": "Privacy-first, cookie-free open-source analytics.",
+    "scriptPatterns": [
+      "plausible\\.io/js/"
+    ],
+    "globalKeys": [
+      "plausible"
+    ]
+  },
+  {
+    "id": "umami",
+    "name": "Umami",
+    "category": "Analytics & Media",
+    "website": "https://umami.is",
+    "description": "Lightweight open-source web analytics.",
+    "scriptPatterns": [
+      "umami\\.js",
+      "cloud\\.umami\\.is"
+    ],
+    "globalKeys": [
+      "umami"
+    ]
+  },
+  {
+    "id": "clarity",
+    "name": "Microsoft Clarity",
+    "category": "Analytics & Media",
+    "website": "https://clarity.ms",
+    "description": "Behavioral analytics and heatmaps.",
+    "scriptPatterns": [
+      "clarity\\.ms/tag/"
+    ],
+    "globalKeys": [
+      "clarity"
+    ]
+  },
+  {
+    "id": "ga4",
+    "name": "Google Analytics (GA4)",
+    "category": "Analytics & Media",
+    "website": "https://analytics.google.com",
+    "description": "Google event measurement and web analytics.",
+    "scriptPatterns": [
+      "googletagmanager\\.com/gtag/js",
+      "google-analytics\\.com/analytics\\.js"
+    ],
+    "globalKeys": [
+      "gtag",
+      "dataLayer"
+    ]
+  },
+  {
+    "id": "gtm",
+    "name": "Google Tag Manager",
+    "category": "Analytics & Media",
+    "website": "https://tagmanager.google.com",
+    "description": "Tag orchestration container for marketing and analytics.",
+    "htmlPatterns": [
+      "googletagmanager\\.com/ns\\.html"
+    ],
+    "scriptPatterns": [
+      "googletagmanager\\.com/gtm\\.js"
+    ],
+    "globalKeys": [
+      "google_tag_manager"
+    ]
+  },
+  {
+    "id": "hlsjs",
+    "name": "HLS.js / Video.js",
+    "category": "Analytics & Media",
+    "website": "https://videojs.com",
+    "description": "Adaptive HTTP Live Streaming and HTML5 video players.",
+    "htmlPatterns": [
+      "\\bvideo-js\\b"
+    ],
+    "scriptPatterns": [
+      "hls\\.min\\.js",
+      "video\\.min\\.js"
+    ],
+    "globalKeys": [
+      "Hls",
+      "videojs"
+    ]
+  },
+  {
+    "id": "intercom",
+    "name": "Intercom",
+    "category": "Analytics & Media",
+    "website": "https://intercom.com",
+    "description": "Customer messaging and support widget.",
+    "scriptPatterns": [
+      "widget\\.intercom\\.io"
+    ],
+    "globalKeys": [
+      "Intercom"
+    ]
+  }
+]

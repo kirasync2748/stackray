@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StackRay</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand-wrap">
+        <span class="brand">StackRay</span>
+        <span id="hostLabel" class="host-label">Scanning...</span>
+      </div>
+      <div class="actions">
+        <span id="scanSpeed" class="speed-label" title="Local scan duration"></span>
+        <button id="rescanBtn" type="button" class="btn-primary" title="Re-scan active tab">Rescan</button>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Inspection sections">
+      <button class="tab active" data-tab="stack" role="tab" aria-selected="true">Stack</button>
+      <button class="tab" data-tab="perf" role="tab" aria-selected="false">Speed</button>
+      <button class="tab" data-tab="headers" role="tab" aria-selected="false">Headers</button>
+      <button class="tab" data-tab="meta" role="tab" aria-selected="false">Meta</button>
+      <button class="tab" data-tab="design" role="tab" aria-selected="false">Design</button>
+    </nav>
+
+    <main id="content" class="content">
+      <div class="state-box">Analyzing active tab locally...</div>
+    </main>
+
+    <script src="detector.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

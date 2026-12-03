@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "StackRay",
+  "short_name": "StackRay",
+  "version": "0.0.1",
+  "description": "Inspect site tech stack, headers & speed locally.",
+  "homepage_url": "https://github.com/kirasync2748/stackray",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "Inspect site with StackRay",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}
